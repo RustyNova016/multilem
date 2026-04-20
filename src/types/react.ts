@@ -1,0 +1,1 @@
+export type setState<T> = (value: T) => void;
