@@ -14,7 +14,7 @@
     "immer": "^11.1.4",
     "lemmy-js-client": "0.19.4",
     "lodash": "^4.18.1",
-    "next": "16.2.2",
+    "next": "16.2.6",
     "primereact": "^10.9.7",
     "react": "19.2.4",
     "react-dom": "19.2.4",
